@@ -1,6 +1,6 @@
 # 参考资料与相关实践
 
-本文档为 RPS v0.3-draft 的初步资料索引。学术研究、国家标准、个人指南和社区讨论的证据性质不同；个人经验不能作为普遍语言规律或历史起源的证明。资料检索日期：2026-12-02。
+本文档为 RPS 的持续维护资料索引。学术研究、国家标准、个人指南和社区讨论的证据性质不同；个人经验不能作为普遍语言规律或历史起源的证明。资料检索日期：2026-12-02。
 
 ## 标准
 
@@ -8,10 +8,19 @@
 
 ## 学术研究
 
-2. 罗琭昕. 网络语言中的“括号+”现象[J]. 沈阳大学学报（社会科学版）, 2018(4). [参考网所载页面](https://m.fx361.com/news/2018/0827/16246353.html)。公开页面可核实半括号、组合标点、位置变化及 BCC 语料检索等内容；全文受访问限制，未核实全文、页码或 DOI，因此不据此概括未读部分。
+2. 罗琭昕. 网络语言中的“括号+”现象[J]. 沈阳大学学报（社会科学版）, 2018, 20(4): 472–476. [DOI](https://doi.org/10.16103/j.cnki.21-1582/c.2018.04.020)。维护者已合法取得全文；第473页讨论四阶段演化模型及输入法解释，第474—476页讨论功能分类、语用失误与独立括号。演化模型并非历时因果验证；原始 PDF 不上传。
 
 3. Li, Jie & Yanling Lin. (2023). Parentheses used as pragmatic strategies in Chinese online socialization. *Pragmatics and Society*, 14(3), 442–460. [DOI: 10.1075/ps.20058.li](https://doi.org/10.1075/ps.20058.li)。[出版方页面](https://www.benjamins.com/catalog/ps.20058.li)。公开摘要说明研究从网络语用学视角分析社交平台中的括号交际策略；未通读全文，不用于证明本规范具体强度或作用域规则。
 4. Song, Chuting & Tiancheng Chen. (2025). Parenthetical annotations on WeChat Moments: metapragmatic usage and the role of platform features. *Discourse, Context & Media*, 68, 100961. [DOI: 10.1016/j.dcm.2025.100961](https://doi.org/10.1016/j.dcm.2025.100961)。[出版方页面](https://www.sciencedirect.com/science/article/pii/S2211695825001102)。公开摘要及页面介绍支持括注元语用功能、平台特性及半括号现象的研究背景；未通读全文。
+
+### 补充文献（2026-12-02）
+
+- 黎昌友（2008）. 网络语言的变异及其成因. 语言与翻译, (4): 51–54. 已取得全文，早期网络语言背景。
+- 张颖炜（2014）. 网络语言标点符号的变异用法. 南通大学学报（社会科学版）, 30(5): 154–160. 已取得全文，标点叠用、零形式及语篇功能背景。
+- Xu & Xia（2023）. Digital tildes (“∼”) may convey more: analyzing innovative uses of tildes in Chinese WeChat messages. [DOI](https://doi.org/10.1515/lass-2023-0009)。开放全文，宿主言语行为与标点功能分列。
+- Zhang 等（2025）. “(scream)(wriggle)(dismally crawl)” – parentheses as semiotic resources for translanguaging and trans-semiotic practices on Chinese micro-blogging. [DOI](https://doi.org/10.1080/10350330.2024.2306548)。仅公开摘要，全文待取得。
+- Steinsiek, Beißwenger & Zang（2025）. Digital punctuation from a contrastive perspective: Corpus-based investigations of ellipsis points in German and Chinese messaging interactions. [DOI](https://doi.org/10.1515/9783111434018-004)。重点正文已读，页面图像未核验。
+- He（2026）. Pragmatic Marker Functions of Sentence-Final Parentheses in High-Context Online Communication Patterns. [DOI](https://doi.org/10.54254/2753-7064/2026.34442)。开放会议论文正文已读，同行评审质量未独立核实。
 
 ## 网络文章与个人规范
 
