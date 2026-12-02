@@ -21,6 +21,17 @@
 
 8. 外研社来源. 《年轻人为什么喜欢在聊天时加上空括号？》. 2024. [新浪转载](https://k.sina.cn/article_2028810631_78ed3187027010u14.html?from=edu)。科普材料讨论空括号或半括号提示言外之意及轻松交流氛围，不能证明两者严格量化等价或历史先后顺序。
 
+## 阅读加工及语料库资料
+
+9. [Investigating the effect of emoji position on eye movements and subjective evaluations on Chinese sarcasm comprehension](https://doi.org/10.1080/00140139.2024.2325534). *Ergonomics*. 2024 在线发表，2025 刊载。相关眼动研究，不直接验证半括号的位置效应。
+10. [The role of emoticons in sarcasm comprehension in younger and older adults: Evidence from an eye-tracking experiment](https://doi.org/10.1177/1747021820922804). 2020 在线发表。颜文字与反讽加工研究。
+11. [Early parafoveal processing in reading Chinese sentences](https://pubmed.ncbi.nlm.nih.gov/19285294/). 2009. 中文阅读中的副中央凹加工研究。
+12. 北京语言大学：[BCC 2.0 使用帮助](https://bcc.blcu.edu.cn/help.html)；[新版发布介绍](https://sllr.blcu.edu.cn/info/1131/10861.htm)。用于核查语料库版本、统计规模与历时查询限制。
+13. 新京报：[不用括号，我就没法好好聊微信了（。](https://k.sina.cn/article_6315462594_1786e4fc201900gz3u.html)，2019-01-01。网络文化讨论。
+14. 中国青年报：[半括号“（”社交，你觉得好用吗？](https://k.sina.cn/article_1726918143_66eeadff01900naib.html?from=mood)，2019-04-17。另一个起源说法，未独立验证传播历史。
+
+阅读加工研究基于可访问摘要和公开页面，不等同于全文审阅或专项实证。完整研究记录见 [README 的研究资料索引](README.md#研究资料research)。
+
 ## 检索词
 
 半括号文化；括号+现象；网络语言标点符号变异；语气修饰；语用标记；网络交际；half-parenthesis; Chinese internet punctuation; pragmatic markers; tone modulation; cyberpragmatics; metapragmatics; parenthetical annotation; pragmatic strategies; mitigation.
