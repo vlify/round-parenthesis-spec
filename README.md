@@ -26,4 +26,8 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 
 后续可通过 Issue 记录新用例、边界条件与修订建议；确认后更新规范及变更记录，并为版本建立 Git 标签。
 
-尚未指定公开许可；如需公开发布，由维护者另行决定。
+## 许可与署名
+
+本仓库的原创文档采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。许可全文见 [LICENSE](LICENSE)。引用的第三方材料适用其各自的权利条款。
+
+建议署名为「RPS Draft，《Round Parenthesis Specification》」，附上[原始仓库](https://github.com/vlify/round-parenthesis-spec)和许可链接，并注明是否作过修改。
