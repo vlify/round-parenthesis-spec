@@ -32,6 +32,18 @@
 
 阅读加工研究基于可访问摘要和公开页面，不等同于全文审阅或专项实证。完整研究记录见 [README 的研究资料索引](README.md#研究资料research)。
 
+## 跨文化历史用例
+
+15. [べた日記？](https://beta.hatenadiary.org/entry/20030211/1044947459)，2003-02-11。搜索索引中的日语省略式括注，原页待复核。
+16. [Intermezzo — 2003 年度存档](https://intermezzo.hateblo.jp/archive/2003)。已读取现存博客存档，含 2003-12-26 的日语 `(ry` 实例及其他未闭合括注；未核验同期快照。
+17. [NekoConTroll — 2009 年度存档](https://kkfexe.blogspot.com/2009/)。已读取中文 ACG 博客 2009-12-17 的 `(ry` 标题，亦有太鼓相关文章与完整括注；不能据此确定直接传播链。
+18. [PTT WOW 板公告](https://www.ptt.cc/bbs/WOW/M.1294657052.A.317.html)，2011-01-10；[Bangumi 新番吐槽](https://bangumi.tv/blog/1526)，2011-02。检索索引线索，原页待复核。
+19. [PTT C_Chat 术语词典的 Disp BBS 转载](https://disp.cc/b/layzer/35LW)，页面记载 2012-02-07 发帖、2012-02-28 转载。已读取转载，含日语来源解释；未直接访问原帖。
+20. [ネットでよく見る「ry」の意味は？](https://gakumado.mynavi.jp/gmd/articles/53862)，2018。日语用语解说，属于后发解释，不是早期使用记录。
+21. [ファンタジア領の鍵番 2004 年 2 月存档](https://hissa.hatenadiary.jp/archive/2004/02)。搜索索引线索，原页待复核。
+
+以上仅支持相关表达的存在及跨文化接触，不证明中文独立半括号直接源自日语；详细证据分级见 [演化假说](research/evolution-hypotheses.md)。
+
 ## 检索词
 
 半括号文化；括号+现象；网络语言标点符号变异；语气修饰；语用标记；网络交际；half-parenthesis; Chinese internet punctuation; pragmatic markers; tone modulation; cyberpragmatics; metapragmatics; parenthetical annotation; pragmatic strategies; mitigation.
