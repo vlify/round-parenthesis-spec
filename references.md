@@ -20,7 +20,7 @@
 - Xu & Xia（2023）. Digital tildes (“∼”) may convey more: analyzing innovative uses of tildes in Chinese WeChat messages. [DOI](https://doi.org/10.1515/lass-2023-0009)。开放全文，宿主言语行为与标点功能分列。
 - Zhang 等（2025）. “(scream)(wriggle)(dismally crawl)” – parentheses as semiotic resources for translanguaging and trans-semiotic practices on Chinese micro-blogging. [DOI](https://doi.org/10.1080/10350330.2024.2306548)。仅公开摘要，全文待取得。
 - Steinsiek, Beißwenger & Zang（2025）. Digital punctuation from a contrastive perspective: Corpus-based investigations of ellipsis points in German and Chinese messaging interactions. [DOI](https://doi.org/10.1515/9783111434018-004)。重点正文已读，页面图像未核验。
-- He（2026）. Pragmatic Marker Functions of Sentence-Final Parentheses in High-Context Online Communication Patterns. [DOI](https://doi.org/10.54254/2753-7064/2026.34442)。开放会议论文正文已读，同行评审质量未独立核实。
+- He, Jiayi (2026). Pragmatic Marker Functions of Sentence-Final Parentheses in High-Context Online Communication Patterns. *Proceedings of the 5th International Conference on Literature, Language, and Culture Development*, 165–172. [DOI](https://doi.org/10.54254/2753-7064/2026.34442)。维护者提供的8页开放获取 PDF 已核对（CC BY 4.0）；讨论信息补偿、语用调节及功能叠加，主要对象为句末括号，不直接验证独立消息的跨消息作用。同行评审质量未独立核实。
 
 ## 网络文章与个人规范
 
