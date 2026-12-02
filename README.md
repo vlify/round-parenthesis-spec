@@ -40,7 +40,8 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 | [GB/T 15834—2011 兼容性分析](research/gbt-15834-compatibility.md) | 相关条款功能对照完成，非正式合规认证 |
 | [阅读时序](research/reading-order.md) | 相关眼动研究提供间接依据，专项实验未实施 |
 | [演化假说与历史文献](research/evolution-hypotheses.md) | 已补充中日历史用例，两条路径尚未历时验证 |
-| [BCC 语料库调研](research/bcc-corpus-study.md) | 八组口语查询已导出，查询内去重后 4,131 条；形式统计及重点复核完成，全量语义标注未完成 |
+| [BCC 语料库调研](research/bcc-corpus-study.md) | 八组口语查询已导出，查询内去重后 4,131 条；形式统计、重点复核及50条开发样本AI预标注完成；人工复核待开展 |
+| [独立括号与语料标注开发](research/standalone-and-annotation.md) | 维护者自述及 BCC 独立用例；作用域与术语归属待议 |
 
 ## AI 辅助创作声明（AI Disclosure）
 
