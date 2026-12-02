@@ -10,15 +10,16 @@
 
 2. 罗琭昕. 网络语言中的“括号+”现象[J]. 沈阳大学学报（社会科学版）, 2018, 20(4): 472–476. [DOI](https://doi.org/10.16103/j.cnki.21-1582/c.2018.04.020)。维护者已合法取得全文；第473页讨论四阶段演化模型及输入法解释，第474—476页讨论功能分类、语用失误与独立括号。演化模型并非历时因果验证；原始 PDF 不上传。
 
-3. Li, Jie & Yanling Lin. (2023). Parentheses used as pragmatic strategies in Chinese online socialization. *Pragmatics and Society*, 14(3), 442–460. [DOI: 10.1075/ps.20058.li](https://doi.org/10.1075/ps.20058.li)。[出版方页面](https://www.benjamins.com/catalog/ps.20058.li)。公开摘要说明研究从网络语用学视角分析社交平台中的括号交际策略；未通读全文，不用于证明本规范具体强度或作用域规则。
-4. Song, Chuting & Tiancheng Chen. (2025). Parenthetical annotations on WeChat Moments: metapragmatic usage and the role of platform features. *Discourse, Context & Media*, 68, 100961. [DOI: 10.1016/j.dcm.2025.100961](https://doi.org/10.1016/j.dcm.2025.100961)。[出版方页面](https://www.sciencedirect.com/science/article/pii/S2211695825001102)。公开摘要及页面介绍支持括注元语用功能、平台特性及半括号现象的研究背景；未通读全文。
+3. Li, Jie & Yanling Lin. (2023). Parentheses used as pragmatic strategies in Chinese online socialization. *Pragmatics and Society*, 14(3), 442–460. [DOI: 10.1075/ps.20058.li](https://doi.org/10.1075/ps.20058.li)。[出版方页面](https://www.benjamins.com/catalog/ps.20058.li)。公开摘要与目录说明研究从网络语用学视角分析社交平台中的括号文本特征、文本功能及语用策略；经 2026-12-02 公开渠道排查确认闭源无开放全文，未通读全文，不用于证明本规范具体强度或作用域规则（详见 [核心文献获取核查](research/core-literature-acquisition.md)）。
+4. Song, Chuting & Tiancheng Chen. (2025). Parenthetical annotations on WeChat Moments: metapragmatic usage and the role of platform features. *Discourse, Context & Media*, 68, 100961. [DOI: 10.1016/j.dcm.2025.100961](https://doi.org/10.1016/j.dcm.2025.100961)。[出版方页面](https://www.sciencedirect.com/science/article/pii/S2211695825001102)。公开摘要及引言片段支持括注元语用功能、平台特性及单括号用法的研究背景；经 2026-12-02 公开渠道排查确认闭源无开放全文，未通读全文（详见 [核心文献获取核查](research/core-literature-acquisition.md)）。
 
 ### 补充文献（2026-12-02）
 
 - 黎昌友（2008）. 网络语言的变异及其成因. 语言与翻译, (4): 51–54. 已取得全文，早期网络语言背景。
 - 张颖炜（2014）. 网络语言标点符号的变异用法. 南通大学学报（社会科学版）, 30(5): 154–160. 已取得全文，标点叠用、零形式及语篇功能背景。
+- Chen, Xinren & Tiancheng Chen（2023）. The naturalness of Chinese online chatting: Organization and recontextualization. *Frontiers in Communication*, 8, 994192. [DOI](https://doi.org/10.3389/fcomm.2023.994192)。开放获取伴随文献，例 6 讨论微信聊天中独立发送 `(bushi)` 的括注监控并引用 `Song and Chen, in preparation`；不可替代 Song & Chen（2025）全文。
 - Xu & Xia（2023）. Digital tildes (“∼”) may convey more: analyzing innovative uses of tildes in Chinese WeChat messages. [DOI](https://doi.org/10.1515/lass-2023-0009)。开放全文，宿主言语行为与标点功能分列。
-- Zhang 等（2025）. “(scream)(wriggle)(dismally crawl)” – parentheses as semiotic resources for translanguaging and trans-semiotic practices on Chinese micro-blogging. [DOI](https://doi.org/10.1080/10350330.2024.2306548)。仅公开摘要，全文待取得。
+- Zhang, Yi, Luoxiangyu Zhang, Wei Ren & Yuanbo Liu. (2025). “(scream)(wriggle)(dismally crawl)” – parentheses as semiotic resources for translanguaging and trans-semiotic practices on Chinese micro-blogging. *Social Semiotics*, 35(2), 294–311 (2024-01-30 在线发表). [DOI](https://doi.org/10.1080/10350330.2024.2306548)。经 2026-12-02 公开渠道排查确认闭源无开放全文，仅公开摘要，全文待取得（详见 [核心文献获取核查](research/core-literature-acquisition.md)）。
 - Steinsiek, Beißwenger & Zang（2025）. Digital punctuation from a contrastive perspective: Corpus-based investigations of ellipsis points in German and Chinese messaging interactions. [DOI](https://doi.org/10.1515/9783111434018-004)。重点正文已读，页面图像未核验。
 - He, Jiayi (2026). Pragmatic Marker Functions of Sentence-Final Parentheses in High-Context Online Communication Patterns. *Proceedings of the 5th International Conference on Literature, Language, and Culture Development*, 165–172. [DOI](https://doi.org/10.54254/2753-7064/2026.34442)。维护者提供的8页开放获取 PDF 已核对（CC BY 4.0）；讨论信息补偿、语用调节及功能叠加，主要对象为句末括号，不直接验证独立消息的跨消息作用。同行评审质量未独立核实。
 

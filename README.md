@@ -42,6 +42,7 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 | [演化假说与历史文献](research/evolution-hypotheses.md) | 已补充中日历史用例，两条路径尚未历时验证 |
 | [BCC 语料库调研](research/bcc-corpus-study.md) | 八组口语查询已导出，查询内去重后 4,131 条；形式统计、重点复核及50条开发样本AI预标注完成；人工复核待开展 |
 | [独立括号与语料标注开发](research/standalone-and-annotation.md) | 维护者确认独立括号兼具情绪表达与前文语气补充；作用域解释方案待审 |
+| [核心文献获取核查](research/core-literature-acquisition.md) | 三篇核心外文文献两轮公开渠道核查确认闭源（0/3 开放全文），已整理人工获取方案 |
 
 ## AI 辅助创作声明（AI Disclosure）
 
