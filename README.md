@@ -30,6 +30,17 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 
 后续可通过 Issue 记录新用例、边界条件与修订建议；确认后更新规范及变更记录，并为版本建立 Git 标签。
 
+## 研究资料（Research）
+
+研究性材料与规范性条款分开维护。现行规范仍为 v0.3-draft；研究结论不自动改变规范规则。
+
+| 文档 | 当前进度 |
+| --- | --- |
+| [GB/T 15834—2011 兼容性分析](research/gbt-15834-compatibility.md) | 相关条款功能对照完成，非正式合规认证 |
+| [阅读时序](research/reading-order.md) | 相关眼动研究提供间接依据，专项实验未实施 |
+| [演化假说与历史文献](research/evolution-hypotheses.md) | 初步时间线，两条路径尚未历时验证 |
+| [BCC 语料库调研](research/bcc-corpus-study.md) | 文献复核及查询设计完成，新版检索结果尚未取得 |
+
 ## AI 辅助创作声明（AI Disclosure）
 
 本项目采用人类主导、人工智能辅助的创作方式（Human-led, AI-assisted）。
