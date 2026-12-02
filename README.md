@@ -7,19 +7,20 @@
 
 > 好（，欢迎阅读这份赛博口癖的规范（（（
 
-当前版本：**v0.2.1-draft**（2026-12-02）。
+当前版本：**v0.3-draft**（2026-12-02）。
 
 ## 摘要（Abstract）
 
-RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的半括号语气修饰用法，包括语气缓和、非严肃性表达、情绪强化、作用域、阅读时序及与传统括注的兼容。优先推荐左圆括号，同时支持语义等价的右圆括号；兼容全角与半角形式，不推荐混用。
+RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的半括号语气修饰用法，包括语气缓和、非严肃性表达、情绪强化、作用域、阅读时序及与传统括注的兼容。优先推荐左圆括号，同时支持语义等价的右圆括号；兼容全角与半角形式，不推荐混用。v0.3 明确自然句、段落及消息边界，兼容空括号，并规定点号括号与其他标点的推荐顺序；少见的复杂组合暂不定义。
 
-**关键词：** 半括号文化、点号括号、圆括号、网络语言、语气修饰、语用功能、情绪表达、标点符号变异。
+**关键词：** 半括号文化、点号括号、圆括号、网络语言、语气修饰、语用功能、情绪表达、标点符号变异、网络语用学、元语用。
 
-**Keywords:** half-parenthesis, round parentheses, internet language, tone modulation, pragmatic markers, emotional expression, punctuation variation.
+**Keywords:** half-parenthesis, round parentheses, internet language, tone modulation, pragmatic markers, emotional expression, punctuation variation, cyberpragmatics, metapragmatics, parenthetical annotation, pragmatic strategies, mitigation.
 
 ## 文档
 
-- [当前规范 v0.2.1-draft](specs/v0.2.1-draft.md)
+- [当前规范 v0.3-draft](specs/v0.3-draft.md)
+- [历史规范 v0.2.1-draft](specs/v0.2.1-draft.md)
 - [历史规范 v0.2-draft](specs/v0.2-draft.md)
 - [历史规范 v0.1-draft](specs/v0.1-draft.md)
 - [参考资料与相关实践](references.md)
