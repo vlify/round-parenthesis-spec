@@ -33,7 +33,7 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 
 本项目采用人类主导、人工智能辅助的创作方式（Human-led, AI-assisted）。
 
-规范的原始构想、语言使用习惯、核心设计原则及最终修订决策由项目维护者提出或确定。OpenAI ChatGPT 参与了规范讨论、边界条件分析、术语整理、文档起草、相关资料检索及版本管理等工作。
+规范的原始构想、语言使用习惯、核心设计原则及最终修订决策由项目维护者提出或确定。AI 参与了规范讨论、边界条件分析、术语整理、文档起草、相关资料检索及版本管理等工作。
 
 本项目的部分文本由大语言模型（LLM）生成或辅助生成。项目维护者负责最终内容的审阅、取舍、发布及维护。
 
@@ -43,7 +43,7 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 
 This project follows a human-led, AI-assisted development process.
 
-The original concept, language usage conventions, core design principles, and final specification decisions originate from or are determined by the project maintainer. OpenAI ChatGPT has assisted with specification discussions, edge-case analysis, terminology, drafting, literature discovery, and version management.
+The original concept, language usage conventions, core design principles, and final specification decisions originate from or are determined by the project maintainer. AI has assisted with specification discussions, edge-case analysis, terminology, drafting, literature discovery, and version management.
 
 Portions of the documentation were generated or assisted by a large language model (LLM). The project maintainer is responsible for reviewing, selecting, publishing, and maintaining the final content.
 
