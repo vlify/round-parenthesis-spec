@@ -1,5 +1,8 @@
 # RPS — Round Parenthesis Specification
 
+[![AI-assisted](https://img.shields.io/badge/AI-assisted-6f42c1)](#ai-辅助创作声明ai-disclosure)
+[![CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE)
+
 非正式网络交流中圆括号的语气修饰扩展规范（个人草案）。
 
 > 好（，欢迎阅读这份赛博口癖的规范（（（
@@ -25,6 +28,26 @@ RPS 以最小化扩展为原则，定义中文非正式网络社交交流中的�
 本项目描述个人网络表达习惯，默认仅适用于制定者本人；其他使用者可以自愿采纳。它不是国家标准，也不要求其他人遵守。
 
 后续可通过 Issue 记录新用例、边界条件与修订建议；确认后更新规范及变更记录，并为版本建立 Git 标签。
+
+## AI 辅助创作声明（AI Disclosure）
+
+本项目采用人类主导、人工智能辅助的创作方式（Human-led, AI-assisted）。
+
+规范的原始构想、语言使用习惯、核心设计原则及最终修订决策由项目维护者提出或确定。OpenAI ChatGPT 参与了规范讨论、边界条件分析、术语整理、文档起草、相关资料检索及版本管理等工作。
+
+本项目的部分文本由大语言模型（LLM）生成或辅助生成。项目维护者负责最终内容的审阅、取舍、发布及维护。
+
+本项目不代表任何 AI 服务提供者的官方立场，也不暗示其对本项目的认可或背书。
+
+### English
+
+This project follows a human-led, AI-assisted development process.
+
+The original concept, language usage conventions, core design principles, and final specification decisions originate from or are determined by the project maintainer. OpenAI ChatGPT has assisted with specification discussions, edge-case analysis, terminology, drafting, literature discovery, and version management.
+
+Portions of the documentation were generated or assisted by a large language model (LLM). The project maintainer is responsible for reviewing, selecting, publishing, and maintaining the final content.
+
+This project is independent of and is not officially endorsed by any AI service provider.
 
 ## 许可与署名
 
